@@ -1,6 +1,6 @@
 import axios from "axios";
 import { useEffect, useState } from "react";
-import PropertyCard from "@/components/property/PropertyCard"; 
+import PropertyCard from "@/components/property/PropertyCard";
 
 export default function Home() {
   const [properties, setProperties] = useState([]);
