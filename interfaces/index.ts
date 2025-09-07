@@ -33,3 +33,12 @@ export interface PillProps {
   label: string;
   onClick?: () => void;
 }
+
+export interface Property {
+  id: string;
+  title: string;
+  description: string;
+  price: number;
+  location: string;
+  imageUrl: string;
+}
